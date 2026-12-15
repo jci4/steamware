@@ -10,7 +10,7 @@ Browse the store, inspect manifests and depots, keep builds, download fixes, and
 [![Discord](https://img.shields.io/discord/1280434554552717364?style=flat-square&logo=discord&logoColor=white&label=Discord)](https://discord.gg/sf55KprmUx)
 [![Platforms](https://img.shields.io/badge/Windows%20%7C%20Linux%20%7C%20macOS-2C2C2C?style=flat-square)](#download)
 
-[Download the latest release](https://github.com/steamware-dev/steamware/releases/latest) · [Join the Discord](https://discord.gg/sf55KprmUx) · [VirusTotal (v1.0.5 scan)](https://www.virustotal.com/gui/file/97c12915c0724424bd67cc5431cc417293ef62d8a3431b36f875d341504a80d3/detection)
+[Download the latest release](https://github.com/steamware-dev/steamware/releases/latest) · [Join the Discord](https://discord.gg/sf55KprmUx) · [VirusTotal (v1.0.5 scan)](https://www.virustotal.com/gui/file/97c12915c0724424bd67cc5431cc417293ef62d8a3431b36f875d341504a80d3/detection) [Website](https://steamware.site) 
 
 </div>
 
